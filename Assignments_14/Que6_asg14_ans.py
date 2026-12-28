@@ -1,0 +1,12 @@
+odd=lambda no: no % 2 != 0
+def main():
+    a = int(input("Enter the number:"))
+    ans =odd(a)
+    print(ans)
+     
+    
+
+
+
+if __name__ =="__main__":
+    main()
